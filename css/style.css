@@ -37,7 +37,7 @@ header {
     margin-bottom: 1.5rem;
 }
 
-h1,
+header nav,
 header::after {
     flex-basis: 100%;
 }
@@ -320,6 +320,29 @@ footer a {
 }
 
 @media (min-width: 900px) {
+    header {
+        column-gap: 1.25rem;
+    }
+
+    /* Stack the buttons beside the name, bottoms on the name's baseline */
+    header h1,
+    header .contact-links {
+        align-self: last baseline;
+    }
+
+    header .contact-links {
+        display: grid;
+        gap: 0.25rem;
+        position: relative;
+        bottom: 0.65rem;
+    }
+
+    header .button {
+        display: flex;
+        padding: 0.25rem 0.75rem;
+        line-height: 1.4;
+    }
+
     #cards {
         grid-template-columns: repeat(2, 1fr);
     }
