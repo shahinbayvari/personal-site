@@ -16,12 +16,13 @@ body {
     line-height: 1.6;
     max-width: 70ch;
     margin-inline: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
 }
 
 .card {
     background-color: var(--surface);
     border: 2px solid var(--border);
-    margin-bottom: 1rem;
     padding-left: 1rem;
     padding-right: 1rem;
 }
@@ -48,4 +49,23 @@ a:hover {
 
 footer {
     color: var(--muted);
+}
+
+#cards {
+    display: grid;
+    gap: 1rem;
+}
+
+#nav {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    gap: 1rem;
+}
+
+@media (min-width: 900px) {
+    #cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
