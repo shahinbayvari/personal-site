@@ -29,7 +29,18 @@ body {
 /* Header: big sans name, pinwheel strip, pill nav */
 
 header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
     padding-top: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+header nav,
+header::after {
+    flex-basis: 100%;
 }
 
 h1 {
@@ -39,14 +50,13 @@ h1 {
     line-height: 1;
     letter-spacing: -0.03em;
     color: var(--bright);
-    margin: 0 0 1.5rem;
+    margin: 0;
 }
 
 header::after {
     content: "";
     display: block;
     height: 1.5rem;
-    margin-top: 1.5rem;
     background-image: conic-gradient(var(--accent) 0 12.5%, transparent 0 25%, var(--accent) 0 37.5%, transparent 0 50%, var(--accent) 0 62.5%, transparent 0 75%, var(--accent) 0 87.5%, transparent 0);
     background-size: 1.5rem 1.5rem;
 }
@@ -256,17 +266,6 @@ a:focus-visible {
     outline-offset: 3px;
 }
 
-#contact {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: last baseline;
-    gap: 1rem 2rem;
-}
-
-#contact h2 {
-    margin: 0;
-}
-
 .contact-links {
     display: flex;
     flex-wrap: wrap;
@@ -315,6 +314,10 @@ footer {
     margin-top: 2rem;
     color: var(--muted);
     text-align: center;
+}
+
+footer a {
+    color: var(--text);
 }
 
 @media (min-width: 900px) {
