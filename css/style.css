@@ -73,6 +73,34 @@ footer {
     top: 0;
 }
 
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--border);
+    border-radius: 0.5rem;
+    background-color: var(--surface);
+    text-decoration: none;
+}
+
+.button:hover {
+    border-color: var(--gold);
+}
+
+.icon {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
 @media (min-width: 900px) {
     #cards {
         grid-template-columns: repeat(2, 1fr);
