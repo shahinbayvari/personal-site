@@ -1,0 +1,51 @@
+:root {
+    --bg: #0B0B16;
+    --surface: #141426;
+    --border: #3A3A66;
+    --text: #E6E9F5;
+    --muted: #A3A8C3;
+    --accent: #6E8BFF;
+    --gold: #FFB627;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Menlo, Consolas, Monaco, Adwaita Mono, Liberation Mono, Lucida Console, monospace;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    max-width: 70ch;
+    margin-inline: auto;
+}
+
+.card {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.tools {
+    color: var(--muted);
+}
+
+h2, h3 {
+    color: var(--accent);
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--gold);
+}
+
+.status {
+    color: var(--gold);
+}
+
+footer {
+    color: var(--muted);
+}
