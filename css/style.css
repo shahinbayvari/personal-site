@@ -64,6 +64,15 @@ footer {
     gap: 1rem;
 }
 
+#skip-link {
+    position: absolute;
+    top: -1000rem;
+}
+
+#skip-link:focus {
+    top: 0;
+}
+
 @media (min-width: 900px) {
     #cards {
         grid-template-columns: repeat(2, 1fr);
