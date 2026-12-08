@@ -156,6 +156,7 @@ h3 {
     line-height: 1.4;
     color: var(--bright);
     margin: 0;
+    max-width: 70ch;
 }
 
 /* Skills: lists as chips */
