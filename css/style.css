@@ -156,7 +156,7 @@ h3 {
     line-height: 1.4;
     color: var(--bright);
     margin: 0;
-    max-width: 70ch;
+    max-width: 60ch;
 }
 
 /* Skills: lists as chips */
@@ -286,5 +286,11 @@ footer a {
 @media (min-width: 900px) {
     #cards {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* About: heading in a narrow left column, text on the right */
+    #about {
+        grid-template-columns: 10rem 1fr;
+        align-items: start;
     }
 }
